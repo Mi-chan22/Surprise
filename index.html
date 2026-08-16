@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday 🎂</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background decorations -->
+    <div class="balloon balloon1">🎈</div>
+    <div class="balloon balloon2">🎈</div>
+    <div class="balloon balloon3">🎈</div>
+    <div class="balloon balloon4">🎈</div>
+
+    <!-- Main Landing Page -->
+    <section class="landing">
+
+        <div class="content">
+
+            <p class="small-text">A Special Day For A Special Person 💖</p>
+
+            <h1>
+                Happy Birthday
+            </h1>
+
+            <!-- Birthday Image -->
+            <div class="birthday-image">
+                <img src="img.png" alt="Happy Birthday">
+            </div>
+
+            <h2 id="friend-name">
+                🎉 To My Amazing Friend 🎉
+            </h2>
+
+            <p class="message">
+                Today is all about you! 🥳
+                Get ready for a little surprise...
+            </p>
+
+            <button id="surpriseBtn">
+                🎁 Open Your Surprise
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Hidden surprise -->
+    <div id="surprise" class="surprise">
+        <div class="surprise-box">
+            <h2>🎂 Surprise! 🎂</h2>
+
+            <div class="surprise-content">
+                <div class="surprise-media">
+                    <video id="surpriseVideo" controls preload="metadata" playsinline poster="surprise-poster.jpg">
+                        <source src="surprise.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+
+            <div class="surprise-caption">
+                <p>
+                    May your birthday be filled with happiness,
+                    laughter, unforgettable memories and lots of love! 💖
+                    Only this thing can tell you how much your important to me and favorite.
+                    I hope you have a wonderful birthday and a fantastic year ahead!...
+                </p>
+
+                <div class="surprise-bottom-btn">
+                    <button id="closeBtn">❤️ Thank You!</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

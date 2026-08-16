@@ -1,0 +1,542 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    overflow: hidden;
+}
+
+/* Main landing page */
+
+.landing {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        radial-gradient(circle at top left, #ff9a9e, transparent 35%),
+        radial-gradient(circle at bottom right, #fad0c4, transparent 35%),
+        linear-gradient(135deg, #ff758c, #ff7eb3);
+
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Main content */
+
+.content {
+    position: relative;
+    z-index: 10;
+    padding: 20px;
+}
+
+
+/* Small heading */
+
+.small-text {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 10px;
+
+    animation: fadeDown 1.5s ease;
+}
+
+
+/* Main heading */
+
+h1 {
+    color: #fff;
+    font-size: 70px;
+    font-weight: 800;
+
+    text-shadow:
+        0 5px 10px rgba(0, 0, 0, 0.2);
+
+    animation: titleAppear 1.5s ease;
+}
+
+
+/* Birthday image */
+
+.birthday-image {
+    margin: 20px auto;
+
+    /* Increased size */
+    width: 600px;
+    height: 380px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    animation: slideFromLeft 2s ease-out;
+}
+
+.birthday-image img {
+    max-width: 100%;
+    max-height: 100%;
+
+    object-fit: contain;
+
+    filter: drop-shadow(0 15px 15px rgba(0, 0, 0, 0.2));
+
+    transition: transform 0.4s ease;
+}
+
+
+/* Image hover effect */
+
+.birthday-image img:hover {
+    transform: scale(1.08) rotate(2deg);
+}
+
+
+/* Friend name */
+
+h2 {
+    color: white;
+    font-size: 30px;
+
+    animation: fadeUp 2s ease;
+}
+
+
+/* Message */
+
+.message {
+    color: white;
+
+    font-size: 18px;
+    margin: 15px auto;
+
+    max-width: 500px;
+
+    line-height: 1.6;
+
+    animation: fadeUp 2.3s ease;
+}
+
+
+/* Surprise button */
+
+button {
+    border: none;
+
+    padding: 15px 30px;
+
+    border-radius: 50px;
+
+    background: white;
+    color: #ff4f81;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.2);
+
+    transition: all 0.3s ease;
+
+    animation: buttonAppear 2.5s ease;
+}
+
+
+button:hover {
+    transform: scale(1.08);
+
+    background: #ffebf1;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+
+/* ========================= */
+/* BALLOONS */
+/* ========================= */
+
+.balloon {
+    position: absolute;
+
+    font-size: 60px;
+
+    animation: floating 5s ease-in-out infinite;
+
+    z-index: 2;
+}
+
+
+.balloon1 {
+    left: 5%;
+    top: 15%;
+
+    animation-delay: 0s;
+}
+
+
+.balloon2 {
+    right: 8%;
+    top: 20%;
+
+    animation-delay: 1s;
+}
+
+
+.balloon3 {
+    left: 12%;
+    bottom: 10%;
+
+    animation-delay: 2s;
+}
+
+
+.balloon4 {
+    right: 15%;
+    bottom: 8%;
+
+    animation-delay: 1.5s;
+}
+
+
+/* ========================= */
+/* SURPRISE POPUP */
+/* ========================= */
+
+.surprise {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    background: rgba(0, 0, 0, 0.7);
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 100;
+}
+
+
+.surprise.active {
+    display: flex;
+
+    animation: fadeIn 0.5s ease;
+}
+
+
+.surprise-box {
+    background: white;
+
+    padding: 48px;
+
+    border-radius: 25px;
+
+    max-width: 760px;
+
+    width: 90%;
+
+    text-align: center;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+
+    animation: popup 0.6s ease;
+}
+
+
+.surprise-box h2 {
+    color: #ff4f81;
+
+    margin-bottom: 20px;
+}
+
+
+.surprise-box p {
+    color: #555;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+.surprise-content {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    justify-content: center;
+}
+
+.surprise-text {
+    max-width: 420px;
+    text-align: left;
+}
+
+.surprise-media video {
+    max-width: 640px;
+    width: 640px;
+    height: 360px; /* 16:9 (HD) */
+    border-radius: 12px;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.28);
+    background: #000;
+    object-fit: contain;
+    display: block;
+}
+
+/* thumbnails removed */
+
+.surprise-bottom-btn {
+    margin-top: 16px;
+}
+
+.surprise-bottom-btn button {
+    padding: 12px 26px;
+    border-radius: 30px;
+}
+
+
+/* ========================= */
+/* ANIMATIONS */
+/* ========================= */
+
+
+/* Birthday image sliding from left */
+
+@keyframes slideFromLeft {
+
+    0% {
+        opacity: 0;
+
+        transform:
+            translateX(-500px)
+            rotate(-15deg);
+    }
+
+    70% {
+        transform:
+            translateX(30px)
+            rotate(3deg);
+    }
+
+    100% {
+        opacity: 1;
+
+        transform:
+            translateX(0)
+            rotate(0);
+    }
+}
+
+
+/* Heading */
+
+@keyframes titleAppear {
+
+    0% {
+        opacity: 0;
+
+        transform:
+            translateY(-100px)
+            scale(0.5);
+    }
+
+    100% {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+/* Fade down */
+
+@keyframes fadeDown {
+
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Fade up */
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Button */
+
+@keyframes buttonAppear {
+
+    from {
+        opacity: 0;
+        transform: scale(0);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* Floating balloons */
+
+@keyframes floating {
+
+    0% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-30px) rotate(5deg);
+    }
+
+    100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+}
+
+
+/* Popup */
+
+@keyframes popup {
+
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+/* Fade */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+@keyframes slideFromLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-500px) rotate(-15deg);
+    }
+
+    70% {
+        transform: translateX(30px) rotate(3deg);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0) rotate(0);
+    }
+}
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 45px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    .birthday-image {
+        /* Larger on mobile too, but still responsive */
+        width: 420px;
+        height: 300px;
+    }
+
+    .small-text {
+        font-size: 14px;
+    }
+
+    .message {
+        font-size: 15px;
+    }
+
+    .balloon {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 540px) {
+    .surprise-content {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .surprise-text {
+        text-align: center;
+    }
+
+    .surprise-media video {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* thumbnails removed */
+}
+
+.surprise-caption {
+    margin-top: 18px;
+    text-align: center;
+}
+
+.surprise-caption p {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
